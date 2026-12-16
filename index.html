@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="nav-brand">Portfolio</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        ☰
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Toggle dark or light theme"
+      >
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Loading & Error Feedback States -->
+    <div id="status-container" class="container status-box" role="status" aria-live="polite">
+      <p id="loading-state">Loading portfolio data...</p>
+      <div id="error-state" class="error-message" hidden>
+        <p id="error-text">Unable to load portfolio data. Please check your connection or JSON file path.</p>
+        <button type="button" id="retry-btn" class="btn">Retry</button>
+      </div>
+    </div>
+
+    <!-- Portfolio Sections (revealed once JSON loads) -->
+    <div id="portfolio-content" hidden>
+      <!-- Home / Hero -->
+      <section id="home" class="section hero-section">
+        <div class="container hero-grid" id="hero-container"></div>
+      </section>
+
+      <!-- About Me -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div id="about-container" class="about-grid"></div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section alt-bg">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div id="skills-container" class="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="projects-header">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-controls">
+              <label for="project-search" class="visually-hidden">Search projects</label>
+              <input
+                type="search"
+                id="project-search"
+                class="search-input"
+                placeholder="Search title or tech..."
+              />
+            </div>
+          </div>
+          <div id="filter-buttons" class="filter-bar" role="group" aria-label="Filter projects by technology"></div>
+          <div id="projects-container" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section alt-bg">
+        <div class="container">
+          <h2 class="section-title">Education</h2>
+          <div id="education-container" class="education-list"></div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <div id="contact-container" class="contact-box"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner" id="footer-container"></div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    ↑ Top
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

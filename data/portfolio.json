@@ -1,0 +1,79 @@
+{
+  "personalInfo": {
+    "fullName": "Renie Louis C. Almida",
+    "role": "Information Technology Student & Web Developer",
+    "tagline": "Handsome by looks, hardworking by nature, and intelligent by code an IT student turning dreams into reality, one line at a time.\"",
+    "ctaText": "Explore My Projects",
+    "ctaLink": "#projects",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait photo of Renie Louis Almida",
+    "about": {
+      "introduction": "Hi everyone! I am a handsome, hardworking, and dedicated IT student passionate about technology, innovation, and learning new things. With confidence, determination, and creativity, I strive to turn my dreams into reality, one line of code at a time!",
+      "background": "I learn best by building;combining my IT coursework with hands-on projects using modern front-end tools, relational databases, and cloud platforms.",
+      "interests": "I am interested in technology, programming, web development, graphic design, and exploring innovative ideas that enhance my creativity and skills.",
+      "goals": " My goal is to become a successful IT professional, continuously improve my knowledge, and use my skills to create meaningful solutions that make a positive impact."
+    },
+    "email": "kazuto123q1@gmail.com",
+    "copyrightYear": "2026"
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/renielouisalmida-code",
+      "handle": "@renielouisalmida-code"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/kazuto.kazuto.940098",
+      "handle": "Renie Louis Almida"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": ["HTML5", "CSS3 (Flexbox & Grid)", "JavaScript (ES6+)", "Responsive Web Design"]
+    },
+    {
+      "category": "Backend & Cloud",
+      "items": ["PostgreSQL", "Supabase", "REST APIs & JSON", "Vercel"]
+    },
+    {
+      "category": "Data & Tools",
+      "items": ["Git & GitHub", "Data Analytics", "Quantitative Methods"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University - Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "2023 - Present",
+      "description": "College of Computing and Information Sciences (CCIS). Focused on web systems, IT sourcing, system architecture, and quantitative methods."
+    }
+  ],
+  "projects": [
+    {
+      "title": "To-Do",
+      "description": "A multi-view task manager and installable PWA featuring natural-language due dates, priority sorting, live countdowns, and optional due-date reminders. Includes a Brain Dump inbox, task completion tracking, and a Recently Deleted view with restore and permanent-delete options. Tasks are cached locally for offline use and sync to Firebase Cloud Firestore when online.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of To-Do Logo",
+      "technologies": ["HTML5", "CSS3", "JavaScript", " Firebase Authentication","Cloud Firestore"],
+      "link": "https://toodo-roan.vercel.app"
+    },
+    {
+      "title": "Hiraya Hub (CCIS Campus & Faculty Tracker)",
+      "description": "A mobile-first campus directory and real-time availability tracker for CCIS faculty, rooms, and class schedules. Features instant search filtering, live room occupancy monitoring, and role-based access powered by a PostgreSQL backend.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Screenshot of the Hiraya Hub (CCIS Campus & Faculty Tracker) Logo",
+      "technologies": ["Tailwind CSS","React", "JavaScript", "Supabase"],
+      "link": "https://jeyeessss.github.io/hiraya-hub/"
+    },
+    {
+      "title": "BaonWise",
+      "description": "A student budgeting app for tracking allowance, expenses, income, and wallet transfers. Includes category spending limits, Google sign-in, Firebase sync, and installable PWA support.",
+      "image": "images/project3.jpg",
+      "imageAlt": "BaonWise allowance tracker app icon",
+      "technologies": ["React", "Vite", "Firebase", "PWA", "Chart.js"],
+      "link": "https://baonwise-two.vercel.app"
+    }
+  ]
+}
