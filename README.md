@@ -21,8 +21,8 @@ A responsive, personal portfolio website built with semantic HTML5, CSS3, and va
 5. **Active Section Navigation Highlighting** & **Back-to-Top Button**
 
 ## Links
-- **GitHub Repository:** https://github.com/renielouisalmida-code/portfolio
-- **Live Website (GitHub Pages):** https://renielouisalmida-code.github.io/portfolio/
+- **GitHub Repository:** https://github.com/renielouisalmida-code/Almida_RenieLouis_AIBJ1
+- **Live Website (GitHub Pages):** https://renielouisalmida-code.github.io/Almida_RenieLouis_AIBJ1/
 
 ## Deployment
 The repository-root workflow at `.github/workflows/pages.yml` publishes this folder to GitHub Pages whenever changes are pushed to `main`. To enable it, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. After the workflow succeeds, the live website is available at the URL above. You can also start a deployment from the repository's **Actions** tab using **Run workflow**.
